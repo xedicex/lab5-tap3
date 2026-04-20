@@ -1,0 +1,27 @@
+div {
+    text-align: center;
+    padding: 25px;
+    font-family: Arial;
+    border: 1px dashed black;
+}
+
+.margin {
+    background-color: white;
+    width: 600px;
+    margin: 20px auto;
+}
+
+.border {
+    background-color: #5d9e7e;
+    border: 1px solid black;
+}
+
+.padding {
+    background-color: #d1d1d1;
+    border: 1px solid black;
+}
+
+.content {
+    background-color: #e8e8e8;
+    border: 1px dashed black;
+}
